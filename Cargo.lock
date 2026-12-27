@@ -36,15 +36,18 @@ checksum = "250f629c0161ad8107cf89319e990051fae62832fd343083bea452d93e2205fd"
 
 [[package]]
 name = "analyssa"
-version = "0.5.0"
+version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2879e5f80711226a2f0226ea504f34f6f13cdc983a64e4c5ab598c65884ebc4a"
+checksum = "04dbebb716288f078901eb489e03a9a4f397a61339fe590fdc4431f264c437a3"
 dependencies = [
  "boxcar",
  "dashmap",
  "log",
  "num_enum",
  "rayon",
+ "rustc-hash",
+ "rustc_apfloat",
+ "smallvec",
  "thiserror 2.0.24",
 ]
 
@@ -574,9 +577,9 @@ dependencies = [
 
 [[package]]
 name = "dotscope"
-version = "0.8.5"
+version = "0.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5b7bbafa08a243eb3f3bc3d077828fc5b758cc80e5ecc53b33a8aa5925cf0b79"
+checksum = "333317b2a54affdb46784f314ce6d45620dc310e616fda54a8be40f66c9b62c0"
 dependencies = [
  "aes",
  "analyssa",
@@ -1707,9 +1710,9 @@ dependencies = [
 
 [[package]]
 name = "quick-xml"
-version = "0.41.0"
+version = "0.42.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e660451e55124f798a69a5af3f49ccfbefbd41910eefd25caf2393e1f3473ec1"
+checksum = "41b1177fdf999d2321d3fb46ff47159d9c1fb9ad66a4879f8c50a0b504615e9b"
 dependencies = [
  "memchr",
 ]
@@ -1896,6 +1899,16 @@ name = "rustc-hash"
 version = "2.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2af34bff64b5830c0d8e220b4e63492bc310b6abc7a97cd7dd4e28899b98ffbf"
+
+[[package]]
+name = "rustc_apfloat"
+version = "0.2.3+llvm-462a31f5a5ab"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "486c2179b4796f65bfe2ee33679acf0927ac83ecf583ad6c91c3b4570911b9ad"
+dependencies = [
+ "bitflags",
+ "smallvec",
+]
 
 [[package]]
 name = "rustc_version"
