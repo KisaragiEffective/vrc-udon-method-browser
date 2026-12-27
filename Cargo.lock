@@ -2785,9 +2785,9 @@ dependencies = [
 
 [[package]]
 name = "worker"
-version = "0.8.7"
+version = "0.10.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4057bce8ec66c80b7e270d884c312e2a4ff60eb997fd02936656106c06a964e5"
+checksum = "9e2051812ca087cf68893e70a342d18852c5a9f619a3c634bb098604c61c259d"
 dependencies = [
  "async-trait",
  "bytes",
@@ -2816,9 +2816,9 @@ dependencies = [
 
 [[package]]
 name = "worker-macros"
-version = "0.8.7"
+version = "0.10.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f3d7389670b55aab89760be149007aeff773cdad7b650d807f7fb556d04bb304"
+checksum = "ae92ea9281dc34bd5bc89fc7a8b789131fb94227e57e5851ca7de4ce10403150"
 dependencies = [
  "async-trait",
  "proc-macro2",
@@ -2832,9 +2832,9 @@ dependencies = [
 
 [[package]]
 name = "worker-sys"
-version = "0.8.7"
+version = "0.10.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6a440092e7ae7c5feb5507fbdc6aee0cc241d132757c83e1729766a24cddff82"
+checksum = "cf8cd44952993e6b82df90ebe36d4660180831b8664a834d0c8a614de0b3be6e"
 dependencies = [
  "cfg-if",
  "js-sys",
