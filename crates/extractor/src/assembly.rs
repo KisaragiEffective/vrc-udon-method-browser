@@ -60,14 +60,14 @@ fn is_udon_extern_wrapper(fullname: &str) -> bool {
 
 #[cfg(not(target_arch = "wasm32"))]
 fn format_cil_type_name(ty: &dotscope::metadata::typesystem::CilType) -> String {
-    let mut fqcn = ty.fullname();
-    if let Some((base, _arity)) = fqcn.rsplit_once('`') {
-        fqcn = base.to_owned();
-    }
+    let fullname = ty.fullname();
+    let fqcn = fullname
+        .rsplit_once('`')
+        .map_or(fullname.as_ref(), |(base, _)| base);
 
     let generic_args = generic_arg_names(ty);
     if generic_args.is_empty() {
-        fqcn
+        fqcn.to_owned()
     } else {
         format!("{fqcn}<{}>", generic_args.join(", "))
     }
